@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<!-- Declares the document type as HTML5 -->
+<html lang="en">
+  <head>
+    <!-- Defines character encoding -->
+    <meta charset="UTF-8" />
+    <!-- Makes the page responsive on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Browser tab title -->
+    <title>Sidebar Menu - CRETA</title>
+    <!-- Links external CSS file -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Linking Google fonts for icons -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+  </head>
+  <body>
+    <!-- Top navigation bar -->
+    <nav class="site-nav">
+      <!-- Button to toggle sidebar -->
+      <button class="sidebar-toggle">
+        <!-- Menu icon -->
+        <span class="material-symbols-rounded">menu</span>
+      </button>
+    </nav>
+
+    <!-- Main layout container -->
+    <div class="container">
+      <!-- Sidebar section -->
+      <aside class="sidebar collapsed">
+        <!-- Sidebar header area -->
+        <div class="sidebar-header">
+          <!-- Logo image -->
+          <img src="logo.png" alt="CodingNepal" class="header-logo" />
+          <!-- Button to close/collapse sidebar -->
+          <button class="sidebar-toggle">
+            <span class="material-symbols-rounded">chevron_left</span>
+          </button>
+        </div>
+
+        <!-- Scrollable sidebar content -->
+        <div class="sidebar-content">
+          <!-- Search form inside sidebar -->
+          <form action="#" class="search-form">
+            <!-- Search icon -->
+            <span class="material-symbols-rounded">search</span>
+            <!-- Search input field -->
+            <input type="search" placeholder="Search..." required />
+          </form>
+
+          <!-- Sidebar navigation menu -->
+          <ul class="menu-list">
+            <!-- Single menu item -->
+            <li class="menu-item">
+              <a href="#" class="menu-link active">
+                <span class="material-symbols-rounded">dashboard</span>
+                <span class="menu-label">Dashboard</span>
+              </a>
+            </li>
+            <!-- Analytics menu item -->
+            <li class="menu-item">
+              <a href="#" class="menu-link">
+                <span class="material-symbols-rounded">insert_chart</span>
+                <span class="menu-label">Analytics</span>
+              </a>
+            </li>
+            <!-- Notifications menu item -->
+            <li class="menu-item">
+              <a href="#" class="menu-link">
+                <span class="material-symbols-rounded">notifications</span>
+                <span class="menu-label">Notifications</span>
+              </a>
+            </li>
+            <!-- Favourites menu item -->
+            <li class="menu-item">
+              <a href="#" class="menu-link">
+                <span class="material-symbols-rounded">star</span>
+                <span class="menu-label">Favourites</span>
+              </a>
+            </li>
+            <!-- Products menu item -->
+            <li class="menu-item">
+              <a href="#" class="menu-link">
+                <span class="material-symbols-rounded">storefront</span>
+                <span class="menu-label">Products</span>
+              </a>
+            </li>
+            <!-- Customers menu item -->
+            <li class="menu-item">
+              <a href="#" class="menu-link">
+                <span class="material-symbols-rounded">group</span>
+                <span class="menu-label">Customers</span>
+              </a>
+            </li>
+            <!-- Settings menu item -->
+            <li class="menu-item">
+              <a href="#" class="menu-link">
+                <span class="material-symbols-rounded">settings</span>
+                <span class="menu-label">Settings</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Sidebar footer section -->
+        <div class="sidebar-footer">
+          <!-- Theme toggle button -->
+          <button class="theme-toggle">
+            <div class="theme-label">
+              <!-- Theme icon -->
+              <span class="theme-icon material-symbols-rounded">dark_mode</span>
+              <!-- Theme label text -->
+              <span class="theme-text">Dark Mode</span>
+            </div>
+            <!-- Toggle switch track -->
+            <div class="theme-toggle-track">
+              <!-- Toggle switch indicator -->
+              <div class="theme-toggle-indicator"></div>
+            </div>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Main page content -->
+      <div class="main-content">
+        <!-- Page heading -->
+        <h1 class="page-title">Dashboard </h1>
+        <!-- Introductory dashboard text -->
+        <p class="card">
+          This project is a responsive sidebar dashboard interface built using
+          HTML, CSS, and vanilla JavaScript. It features a collapsible sidebar,
+          interactive navigation menu, built-in search functionality, and a
+          persistent light/dark theme toggle using localStorage.
+        </p>
+      </div>
+    </div>
+
+    <!-- External JavaScript file -->
+    <script src="script.js"></script>
+  </body>
+</html>
